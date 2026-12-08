@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmar Presença — Clara & Rafael</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header>
+        <h1>Clara & Roberta — 15 de Maio de 2027</h1>
+        <nav aria-label="Menu Principal">
+            <ul>
+                <li><a href="index.html">O Convite</a></li>
+                <li><a href="confirmacao.html">Confirmar Presença</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cartao">
+            <h2>Confirmação de Presença</h2>
+            <p>
+                Por favor, preencha o formulário abaixo para confirmar a sua participação em nosso casamento. Pedimos a gentileza de responder até o dia 20 de Abril para organizarmos tudo com muito carinho.
+            </p>
+
+            <form action="#" method="post">
+                <div class="campo-grupo">
+                    <label for="nome-completo">Nome Completo:</label>
+                    <input type="text" id="nome-completo" name="nome_completo" required minlength="3">
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="telefone">Telefone / WhatsApp:</label>
+                    <input type="tel" id="telefone" name="telefone" required>
+                </div>
+
+                <fieldset>
+                    <legend>Você poderá comparecer ao casamento?</legend>
+                    <div class="opcao-item">
+                        <input type="radio" id="presenca-sim" name="presenca" value="sim" required>
+                        <label for="presenca-sim">Sim, confirmo minha presença com alegria</label>
+                    </div>
+                    <div class="opcao-item">
+                        <input type="radio" id="presenca-nao" name="presenca" value="nao">
+                        <label for="presenca-nao">Infelizmente não poderei comparecer</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Você levará acompanhante?</legend>
+                    <div class="opcao-item">
+                        <input type="radio" id="acomp-nao" name="acompanhante" value="nenhum" required>
+                        <label for="acomp-nao">Não, irei sozinho(a)</label>
+                    </div>
+                    <div class="opcao-item">
+                        <input type="radio" id="acomp-sim" name="acompanhante" value="um">
+                        <label for="acomp-sim">Sim, levarei 1 acompanhante</label>
+                    </div>
+                    <div class="campo-grupo-interno">
+                        <label for="nome-acompanhante">Nome completo do acompanhante (se houver):</label>
+                        <input type="text" id="nome-acompanhante" name="nome_acompanhante">
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Possui alguma restrição alimentar ou alergia? (Marque todas que se aplicam)</legend>
+                    <div class="opcao-item">
+                        <input type="checkbox" id="rest-celiaco" name="restricoes" value="celiaco">
+                        <label for="rest-celiaco">Doença Celíaca / Intolerância a Glúten</label>
+                    </div>
+                    <div class="opcao-item">
+                        <input type="checkbox" id="rest-lactose" name="restricoes" value="lactose">
+                        <label for="rest-lactose">Intolerância à Lactose</label>
+                    </div>
+                    <div class="opcao-item">
+                        <input type="checkbox" id="rest-alergia" name="restricoes" value="alergia">
+                        <label for="rest-alergia">Alergia a Frutos do Mar ou Oleaginosas (castanhas/amendoim)</label>
+                    </div>
+                    <div class="opcao-item">
+                        <input type="checkbox" id="rest-vegano" name="restricoes" value="vegano">
+                        <label for="rest-vegano">Vegetariano(a) ou Vegano(a)</label>
+                    </div>
+                </fieldset>
+
+                <div class="campo-grupo">
+                    <label for="observacoes">Outras alergias específicas ou recado para as noivas:</label>
+                    <textarea id="observacoes" name="observacoes" rows="4"></textarea>
+                </div>
+
+                <button type="submit">Enviar Confirmação</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Com carinho, Clara &amp; Roberta — 2027.</p>
+    </footer>
+
+</body>
+</html>

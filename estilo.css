@@ -1,0 +1,182 @@
+/* Configurações Gerais e Tipografia */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FAF7F2;
+    color: #1F3A32;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+h1, h2 {
+    font-family: Georgia, serif;
+    color: #1F3A32;
+    margin-top: 0;
+}
+
+h2 {
+    color: #9C7A3C;
+    border-bottom: 1px solid #9C7A3C;
+    padding-bottom: 8px;
+}
+
+/* Cabeçalho e Menu de Navegação */
+header {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 30px auto;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+nav a {
+    color: #1F3A32;
+    font-weight: bold;
+    text-decoration: none;
+    padding-bottom: 4px;
+    border-bottom: 2px solid #9C7A3C;
+}
+
+nav a:hover {
+    color: #9C7A3C;
+}
+
+/* Cartões Centralizados */
+.cartao {
+    background-color: #FFFFFF;
+    border: 2px solid #9C7A3C;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 720px;
+    margin: 0 auto 25px auto;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #9C7A3C;
+    max-width: 720px;
+    margin: 25px auto;
+}
+
+/* Imagens */
+.foto-capa,
+.foto-local {
+    width: 100%;
+    max-height: 360px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #9C7A3C;
+    margin-bottom: 16px;
+}
+
+/* Formulários */
+.campo-grupo {
+    margin-bottom: 20px;
+}
+
+.campo-grupo-interno {
+    margin-top: 15px;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.opcao-item {
+    margin-bottom: 10px;
+}
+
+.opcao-item label {
+    font-weight: normal;
+    margin-bottom: 0;
+    margin-left: 6px;
+    cursor: pointer;
+}
+
+fieldset {
+    border: 2px solid #9C7A3C;
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: bold;
+    color: #1F3A32;
+    padding: 0 8px;
+}
+
+input[type="text"],
+input[type="tel"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    color: #1F3A32;
+    background-color: #FFFFFF;
+    border: 2px solid #1F3A32;
+    border-radius: 6px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #1F3A32;
+    cursor: pointer;
+}
+
+/* Botões e Links-Botão */
+button,
+.botao {
+    background-color: #1F3A32;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover,
+.botao:hover {
+    background-color: #9C7A3C;
+}
+
+/* Regra Obrigatória de Foco para Acessibilidade */
+a:focus,
+input:focus,
+textarea:focus,
+button:focus {
+    outline: 4px solid #005FCC;
+    outline-offset: 3px;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    max-width: 720px;
+    margin: 30px auto 10px auto;
+    font-weight: bold;
+    color: #1F3A32;
+}
